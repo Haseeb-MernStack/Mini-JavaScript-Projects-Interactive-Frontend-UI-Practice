@@ -1,0 +1,45 @@
+.todo-container {
+    width: 300px;
+    margin: 50px auto;
+    font-family: Arial;
+    text-align: center;
+}
+
+input {
+    width: 80%;
+    padding: 8px;
+    font-size: 15px;
+}
+
+button {
+    padding: 8px 12px;
+    margin-left: 5px;
+    background: #4e73df;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #2e59d9;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+li {
+    background: #f1f1f1;
+    padding: 10px;
+    margin: 8px 0;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.2s;
+}
+
+li:hover {
+    background: #e2e2e2;
+}
